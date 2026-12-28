@@ -1,0 +1,15 @@
+TIMEOUT: '20'
+DELAY: '0.15'
+
+SITEURL: 'https://sony_liv:sony_tata@123@prodweb.sonyliv.com/'
+
+
+#select environment
+#ENVIRONMENT: PREPROD
+ENVIRONMENT: PROD
+
+#select browser
+BROWSER_TYPE: 'Chrome'
+#BROWSER_TYPE: 'Firefox'
+# BROWSER_TYPE: 'Opera'
+#BROWSER_TYPE: 'Edge'
