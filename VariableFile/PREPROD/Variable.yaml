@@ -1,0 +1,2 @@
+Homepage : 'https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index'
+Homepage_image_xpath: '//li[@class="oxd-userdropdown"]'

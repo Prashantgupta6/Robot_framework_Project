@@ -1,12 +1,12 @@
 TIMEOUT: '20'
 DELAY: '0.15'
 
-SITEURL: 'https://sony_liv:sony_tata@123@prodweb.sonyliv.com/'
+SITEURL: 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
 
 
 #select environment
-#ENVIRONMENT: PREPROD
-ENVIRONMENT: PROD
+ENVIRONMENT: PREPROD
+#ENVIRONMENT: PROD
 
 #select browser
 BROWSER_TYPE: 'Chrome'
