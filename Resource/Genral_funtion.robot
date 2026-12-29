@@ -11,7 +11,7 @@ Library        XML
 Resource       ${EXECDIR}/Resource/TestSetup_Teardown.robot
 
 Variables      ${EXECDIR}/VariableFile/Common_config.yaml
-Variables      ${EXECDIR}/VariableFile/${ENVIRONMENT}/Common_Config.yaml
+Variables      ${EXECDIR}/VariableFile/${ENVIRONMENT}/Variable.yaml
 Variables      ${EXECDIR}/VariableFile/${ENVIRONMENT}/Variable.yaml
 
 

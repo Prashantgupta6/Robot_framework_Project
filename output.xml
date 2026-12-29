@@ -1,52 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.14.7 on win32)" generated="2026-12-29T14:44:43.981440" rpa="false" schemaversion="5">
-<suite id="s1" name="Dasboard validation" source="C:\Users\Prash\PycharmProjects\Robot_framework_Project\Testsuite\Dasboard_validation.robot">
+<robot generator="Robot 7.5.1 (Python 3.14.7 on win32)" generated="2026-12-29T17:44:46.794385" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot framework Project" source="C:\Users\Prash\PycharmProjects\Robot_framework_Project">
+<suite id="s1-s1" name="Testsuite" source="C:\Users\Prash\PycharmProjects\Robot_framework_Project\Testsuite">
+<suite id="s1-s1-s1" name="Dasboard validation" source="C:\Users\Prash\PycharmProjects\Robot_framework_Project\Testsuite\Dasboard_validation.robot">
 <kw name="SUITE SETUP" owner="TestSetup_Teardown" type="SETUP">
 <kw name="Set Library Search Order" owner="BuiltIn">
 <arg>SeleniumLibrary</arg>
 <doc>Sets the resolution order to use when a name matches multiple keywords.</doc>
-<status status="PASS" start="2026-12-29T14:44:44.719650" elapsed="0.000426"/>
+<status status="PASS" start="2026-12-29T17:44:47.564545" elapsed="0.000465"/>
 </kw>
 <kw name="LAUNCH BROWSER" owner="Genral_funtion">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-29T14:44:44.720837" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<msg time="2026-12-29T17:44:47.566271" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
 <arg>${SITEURL}</arg>
 <arg>chrome</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-29T14:44:44.720631" elapsed="4.884048"/>
+<status status="PASS" start="2026-12-29T17:44:47.566015" elapsed="4.296756"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-12-29T14:44:49.604938" elapsed="0.031400"/>
+<status status="PASS" start="2026-12-29T17:44:51.863015" elapsed="0.033216"/>
 </kw>
-<status status="PASS" start="2026-12-29T14:44:44.720279" elapsed="4.916342"/>
+<status status="PASS" start="2026-12-29T17:44:47.565562" elapsed="4.330838"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-12-29T14:44:49.637194" level="INFO">Opening url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'</msg>
+<msg time="2026-12-29T17:44:51.896841" level="INFO">Opening url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'</msg>
 <arg>${SITEURL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-12-29T14:44:49.636887" elapsed="0.754511"/>
+<status status="PASS" start="2026-12-29T17:44:51.896587" elapsed="1.435303"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>opensource-demo.orangehrmlive.com --&gt; OPENED</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-12-29T14:44:50.391724" elapsed="0.001439"/>
+<status status="PASS" start="2026-12-29T17:44:53.332281" elapsed="0.000878"/>
 </kw>
-<status status="PASS" start="2026-12-29T14:44:44.718644" elapsed="5.674773"/>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:44:53.333875" level="INFO">Opening url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'</msg>
+<arg>${SITEURL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-12-29T17:44:53.333483" elapsed="1.923346"/>
 </kw>
-<test id="s1-t1" name="TC-1:Verify Metadata '+' (add to My List) functionality on Show details page" line="13">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@placeholder='Username']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-29T17:44:55.257296" elapsed="0.848138"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:44:56.105963" level="INFO">Typing text 'Admin' into text field '//input[@placeholder='Username']'.</msg>
+<arg>//input[@placeholder='Username']</arg>
+<arg>Admin</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-29T17:44:56.105689" elapsed="0.070616"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@placeholder='Password']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-29T17:44:56.176544" elapsed="0.014632"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:44:56.191681" level="INFO">Typing text 'admin123' into text field '//input[@placeholder='Password']'.</msg>
+<arg>//input[@placeholder='Password']</arg>
+<arg>admin123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-29T17:44:56.191407" elapsed="0.076905"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:44:56.268821" level="INFO">Clicking button '//button[normalize-space()='Login']'.</msg>
+<arg>//button[normalize-space()='Login']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-29T17:44:56.268560" elapsed="0.071671"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-29T17:45:00.341545" level="INFO">Slept 4 seconds.</msg>
+<msg time="2026-12-29T17:45:00.341676" level="INFO">for checking dash board</msg>
+<arg>4s</arg>
+<arg>for checking dash board</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-29T17:44:56.340498" elapsed="4.001280"/>
+</kw>
+<status status="PASS" start="2026-12-29T17:44:47.563206" elapsed="12.778769"/>
+</kw>
+<test id="s1-s1-s1-t1" name="TC-1:Verify Metadata '+' (add to My List) functionality on Show details page" line="13">
 <kw name="TEST SETUP" owner="TestSetup_Teardown" type="SETUP">
-<msg time="2026-12-29T14:44:50.394615" level="FAIL">User keyword cannot be empty.</msg>
-<status status="FAIL" start="2026-12-29T14:44:50.394545" elapsed="0.000134">User keyword cannot be empty.</status>
+<kw name="GO TO HOMEPAGE" owner="Genral_funtion">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:45:00.344142" level="INFO">Opening url 'https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index'</msg>
+<arg>${Homepage}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-12-29T17:45:00.343994" elapsed="0.613975"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${Homepage_image_xpath}</arg>
+<arg>${TIMEOUT}</arg>
+<arg>error= Home Page not loaded</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-29T17:45:00.958315" elapsed="0.422081"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Homepage Successfully Opened</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-12-29T17:45:01.380651" elapsed="0.000509"/>
+</kw>
+<status status="PASS" start="2026-12-29T17:45:00.343722" elapsed="1.037568"/>
+</kw>
+<status status="PASS" start="2026-12-29T17:45:00.343182" elapsed="1.038187"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>hello test i am here</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-12-29T17:45:01.381863" elapsed="0.000512"/>
 </kw>
 <kw name="Run Keyword If Test Failed" owner="BuiltIn" type="TEARDOWN">
-<kw name="TEST TEARDOWN">
-<msg time="2026-12-29T14:44:50.404785" level="FAIL">No keyword with name 'TEST TEARDOWN' found.</msg>
-<status status="FAIL" start="2026-12-29T14:44:50.404564" elapsed="0.000314">No keyword with name 'TEST TEARDOWN' found.</status>
-</kw>
 <arg>TEST TEARDOWN</arg>
 <doc>Runs the given keyword with the given arguments, if the test failed.</doc>
-<status status="FAIL" start="2026-12-29T14:44:50.395209" elapsed="0.009830">No keyword with name 'TEST TEARDOWN' found.</status>
+<status status="PASS" start="2026-12-29T17:45:01.383053" elapsed="0.001829"/>
 </kw>
 <doc>Verifies the '+' functionality of adding to my list</doc>
 <tag>NonSubscribed</tag>
@@ -55,39 +122,79 @@
 <tag>SuperPremium</tag>
 <tag>TC1</tag>
 <tag>WWE</tag>
-<status status="FAIL" start="2026-12-29T14:44:50.393625" elapsed="0.011715">Setup failed:
-User keyword cannot be empty.
-
-Also teardown failed:
-No keyword with name 'TEST TEARDOWN' found.</status>
+<status status="PASS" start="2026-12-29T17:45:00.342151" elapsed="1.043173"/>
 </test>
 <kw name="SUITE TEARDOWN" owner="TestSetup_Teardown" type="TEARDOWN">
 <kw name="Log To Console" owner="BuiltIn">
 <arg>TEST ISSUE IN LOG IN --&gt; ABOUT TO LOG OUT</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-12-29T14:44:50.407586" elapsed="0.000908"/>
+<status status="PASS" start="2026-12-29T17:45:01.390599" elapsed="0.001097"/>
 </kw>
-<status status="PASS" start="2026-12-29T14:44:50.406916" elapsed="0.001761"/>
+<kw name="GO TO HOMEPAGE" owner="Genral_funtion">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:45:01.392517" level="INFO">Opening url 'https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index'</msg>
+<arg>${Homepage}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-12-29T17:45:01.392319" elapsed="0.929057"/>
 </kw>
-<status status="FAIL" start="2026-12-29T14:44:43.987007" elapsed="6.421746"/>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${Homepage_image_xpath}</arg>
+<arg>${TIMEOUT}</arg>
+<arg>error= Home Page not loaded</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-29T17:45:02.321935" elapsed="1.041644"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Homepage Successfully Opened</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-12-29T17:45:03.363830" elapsed="0.000490"/>
+</kw>
+<status status="PASS" start="2026-12-29T17:45:01.392022" elapsed="1.972410"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:45:03.365083" level="INFO">Clicking element '//span[@class='oxd-userdropdown-tab']'.</msg>
+<arg>//span[@class='oxd-userdropdown-tab']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-29T17:45:03.364729" elapsed="0.059772"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-29T17:45:03.425269" level="INFO">Clicking element '//a[normalize-space()='Logout']'.</msg>
+<arg>//a[normalize-space()='Logout']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-29T17:45:03.424843" elapsed="3.111687"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-29T17:45:10.539300" level="INFO">Slept 4 seconds.</msg>
+<arg>4s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-29T17:45:06.537334" elapsed="4.002135"/>
+</kw>
+<status status="PASS" start="2026-12-29T17:45:01.390259" elapsed="9.149396"/>
+</kw>
+<status status="PASS" start="2026-12-29T17:44:46.860854" elapsed="23.678882"/>
+</suite>
+<status status="PASS" start="2026-12-29T17:44:46.858833" elapsed="23.684523"/>
+</suite>
+<status status="PASS" start="2026-12-29T17:44:46.796907" elapsed="23.749839"/>
 </suite>
 <statistics>
 <total>
-<stat pass="0" fail="1" skip="0">All Tests</stat>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
-<stat pass="0" fail="1" skip="0">NonSubscribed</stat>
-<stat pass="0" fail="1" skip="0">Premium</stat>
-<stat pass="0" fail="1" skip="0">Special</stat>
-<stat pass="0" fail="1" skip="0">SuperPremium</stat>
-<stat pass="0" fail="1" skip="0">TC1</stat>
-<stat pass="0" fail="1" skip="0">WWE</stat>
+<stat pass="1" fail="0" skip="0">NonSubscribed</stat>
+<stat pass="1" fail="0" skip="0">Premium</stat>
+<stat pass="1" fail="0" skip="0">Special</stat>
+<stat pass="1" fail="0" skip="0">SuperPremium</stat>
+<stat pass="1" fail="0" skip="0">TC1</stat>
+<stat pass="1" fail="0" skip="0">WWE</stat>
 </tag>
 <suite>
-<stat name="Dasboard validation" id="s1" pass="0" fail="1" skip="0">Dasboard validation</stat>
+<stat name="Robot framework Project" id="s1" pass="1" fail="0" skip="0">Robot framework Project</stat>
+<stat name="Testsuite" id="s1-s1" pass="1" fail="0" skip="0">Robot framework Project.Testsuite</stat>
+<stat name="Dasboard validation" id="s1-s1-s1" pass="1" fail="0" skip="0">Robot framework Project.Testsuite.Dasboard validation</stat>
 </suite>
 </statistics>
 <errors>
-<msg time="2026-12-29T14:44:44.716218" level="ERROR">Error in file 'C:\Users\Prash\PycharmProjects\Robot_framework_Project\Resource\Genral_funtion.robot' on line 14: Variable file 'C:\Users\Prash\PycharmProjects\Robot_framework_Project\VariableFile\PREPROD\Common_Config.yaml' does not exist.</msg>
 </errors>
 </robot>
